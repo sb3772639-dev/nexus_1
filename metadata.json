@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — Next Generation Intelligence",
+  "description": "Integrated AI, AGI Research, and ASI Safety platform with a SQLite-backed capability registry, experiment runner, live execution console, benchmark suite, knowledge center, and visual automation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
